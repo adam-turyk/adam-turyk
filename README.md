@@ -13,11 +13,14 @@ I'm currently building my programming skills through university projects and per
 
 ## My Projects
 
-### QueSkip
-A Java-based click-and-collect food ordering application I'm developing independently. The aim is to make takeaway collection easier by allowing customers to book collection time slots.
+### [QueSkip](https://github.com/adam-turyk/QueSkip)
+An independent Java-based click-and-collect food ordering application I'm developing. The aim is to make takeaway collection easier by allowing customers to book collection time slots.
 
-### Fit Buddy
-A fitness tracking web application prototype developed as a university project using HTML, CSS, JavaScript and a Deno/TypeScript backend.
+### [Fit Buddy](https://github.com/adam-turyk/fitbuddy)
+A fitness tracking web application prototype developed as a university project using TypeScript, HTML and CSS, with a Deno backend.
+
+### [DMA Car Parts](https://github.com/adam-turyk/DMACarParts)
+An e-commerce web application developed as part of a university group project. My main responsibility was customer management, including database development, registration, login and input validation using C# and SQL Server.
 
 ## Currently Learning
 
@@ -29,18 +32,5 @@ A fitness tracking web application prototype developed as a university project u
 ## My Goal
 
 To keep improving as a developer, build applications that solve real problems and gain experience working on real-world software projects.
-
-<!--
-**adam-turyk/adam-turyk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
 Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
