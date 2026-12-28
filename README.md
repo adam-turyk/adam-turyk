@@ -20,7 +20,7 @@ An independent Java-based click-and-collect food ordering application I'm develo
 A fitness tracking web application prototype developed as a university project using TypeScript, HTML and CSS, with a Deno backend.
 
 ### [DMA Car Parts](https://github.com/adam-turyk/DMACarParts)
-An e-commerce web application developed as part of a university group project. My main responsibility was customer management, including database development, registration, login and input validation using C# and SQL Server.
+An e-commerce web application developed as part of a university group project. My main responsibility was customer management, including database development,  basic user login and input validation using C# and SQL Server.
 
 ## Currently Learning
 
