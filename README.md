@@ -32,5 +32,4 @@ An e-commerce web application developed as part of a university group project. M
 ## My Goal
 
 To keep improving as a developer, build applications that solve real problems and gain experience working on real-world software projects.
-Here are some ideas to get you started:
 
